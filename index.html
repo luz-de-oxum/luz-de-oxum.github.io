@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luz de Oxum | Búzios y cartas</title>
+  <meta name="description" content="Jogo de búzios, tirada de cartas y orientación espiritual. Agendá tu consulta por WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Estrellas de fondo -->
+  <div class="estrellas" aria-hidden="true"></div>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="#inicio" class="logo">✺ <span class="js-nombre">Luz de Oxum</span></a>
+      <button class="menu-boton" aria-label="Abrir menú" onclick="document.body.classList.toggle('menu-abierto')">☰</button>
+      <nav class="menu">
+        <a href="#servicios">Consultas</a>
+        <a href="#como">Cómo cumunicarte</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#" class="boton boton--chico js-whatsapp">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== PORTADA ===== -->
+  <section class="portada" id="inicio">
+    <div class="contenedor portada__grilla">
+      <div>
+        <p class="etiqueta">Ora Yê Yê Ô · Búzios · Cartas</p>
+        <h1>Que las aguas de Oxum<br><em>iluminen tu camino.</em></h1>
+        <p class="portada__bajada">Consultas espirituales bajo la protección de Oxum, Orixá de las aguas dulces, del amor y la prosperidad. Agendá tu día y horario por WhatsApp.</p>
+        <div class="portada__botones">
+          <a href="#" class="boton js-whatsapp">Agendar consulta</a>
+          <a href="#servicios" class="boton boton--borde">Ver consultas</a>
+        </div>
+      </div>
+      <div class="portada__arte" aria-hidden="true">
+        <div class="onda onda--1"></div>
+        <div class="onda onda--2"></div>
+        <div class="onda onda--3"></div>
+        <div class="espejo"><span>✺</span></div>
+        <span class="brillo brillo--1">✦</span>
+        <span class="brillo brillo--2">✧</span>
+        <span class="brillo brillo--3">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="seccion" id="servicios">
+    <div class="contenedor">
+      <p class="etiqueta">Nuestras consultas</p>
+      <h2>¿En qué te podemos ayudar?</h2>
+
+      <div class="servicios">
+        <article class="servicio">
+          <div class="servicio__icono">🐚</div>
+          <h3>Jogo de búzios</h3>
+          <p>Consulta a través de los búzios para conocer tu camino, tus orixás y recibir orientación.</p>
+          <span class="servicio__dato">Presencial u online</span>
+          <a href="#" class="boton boton--chico js-whatsapp" data-servicio="Jogo de búzios">Consultar</a>
+        </article>
+
+        <article class="servicio">
+          <div class="servicio__icono">🃏</div>
+          <h3>Tirada de cartas</h3>
+          <p>Lectura de cartas sobre amor, trabajo, salud emocional y decisiones importantes.</p>
+          <span class="servicio__dato">Presencial u online</span>
+          <a href="#" class="boton boton--chico js-whatsapp" data-servicio="Tirada de cartas">Consultar</a>
+        </article>
+
+        <article class="servicio">
+          <div class="servicio__icono">📱</div>
+          <h3>Consulta online</h3>
+          <p>Si estás lejos, hacemos la consulta por videollamada de WhatsApp desde donde estés.</p>
+          <span class="servicio__dato">Por videollamada</span>
+          <a href="#" class="boton boton--chico js-whatsapp" data-servicio="Consulta online">Consultar</a>
+        </article>
+
+        <article class="servicio">
+          <div class="servicio__icono">🕯️</div>
+          <h3>Limpieza espiritual</h3>
+          <p>Trabajo de limpieza y protección para renovar tus energías.</p>
+          <span class="servicio__dato">Presencial</span>
+          <a href="#" class="boton boton--chico js-whatsapp" data-servicio="Limpieza espiritual">Consultar</a>
+        </article>
+
+        <article class="servicio">
+          <div class="servicio__icono">🌿</div>
+          <h3>Baños de hierbas</h3>
+          <p>Preparamos baños de hierbas según lo que necesites en este momento.</p>
+          <span class="servicio__dato">Con previa consulta</span>
+          <a href="#" class="boton boton--chico js-whatsapp" data-servicio="Baños de hierbas">Consultar</a>
+        </article>
+
+        <article class="servicio">
+          <div class="servicio__icono">✨</div>
+          <h3>Orientación espiritual</h3>
+          <p>Un espacio para conversar, escucharte y acompañarte en tu proceso.</p>
+          <span class="servicio__dato">Presencial u online</span>
+          <a href="#" class="boton boton--chico js-whatsapp" data-servicio="Orientación espiritual">Consultar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CÓMO ES LA CONSULTA ===== -->
+  <section class="seccion seccion--alterna" id="como">
+    <div class="contenedor">
+      <p class="etiqueta">Paso a paso</p>
+      <h2>¿Cómo agendar tu consulta?</h2>
+      <div class="pasos">
+        <div class="paso">
+          <span class="paso__numero">1</span>
+          <h3>Escribinos</h3>
+          <p>Mandanos un mensaje por WhatsApp contándonos qué consulta te interesa.</p>
+        </div>
+        <div class="paso">
+          <span class="paso__numero">2</span>
+          <h3>Coordinamos</h3>
+          <p>Te pasamos los días y horarios disponibles, y el valor de la consulta.</p>
+        </div>
+        <div class="paso">
+          <span class="paso__numero">3</span>
+          <h3>Tu consulta</h3>
+          <p>Te recibimos en nuestro espacio o nos conectamos por videollamada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="seccion" id="nosotros">
+    <div class="contenedor nosotros">
+      <div>
+        <p class="etiqueta">Nosotros</p>
+        <h2>Un espacio de fe, energía y amor</h2>
+        <p>Hace más de 15 años guiando y acompañando a personas en sus caminos. Trabajamos con las energías y con la luz de Oxum, y a través de las cartas y los búzios te ayudamos a ver con más claridad tu presente. Cada consulta se hace con amor, respeto y total confidencialidad.</p>
+      </div>
+      <ul class="beneficios">
+        <li><span>✦</span> Trabajo con energías y la luz de Oxum</li>
+        <li><span>✦</span> Atención personalizada</li>
+        <li><span>✦</span> Total confidencialidad</li>
+        <li><span>✦</span> Consultas presenciales y online</li>
+        <li><span>✦</span> Más de 15 años de experiencia</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="seccion seccion--alterna" id="contacto">
+    <div class="contenedor contacto">
+      <div class="contacto__caja">
+        <h3>📍 Dirección</h3>
+        <p>Zona Centro - Montevideo</p>
+      </div>
+      <div class="contacto__caja">
+        <h3>🕒 Horarios</h3>
+        <p>Lunes a sábado</p>
+      </div>
+      <div class="contacto__caja">
+        <h3>📱 WhatsApp</h3>
+        <p>Escribinos y coordinamos tu consulta.</p>
+        <a href="#" class="boton boton--chico js-whatsapp">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <p>© <span id="anio"></span> <span class="js-nombre">Luz de Oxum</span> · Ora Yê Yê Ô 💛 ·</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="whatsapp-flotante js-whatsapp" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.7 8.6 23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
